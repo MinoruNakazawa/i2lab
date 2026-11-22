@@ -14,69 +14,72 @@
 <text x="58" y="131.5" text-anchor="end" font-size="12">45</text>
 <path d="M70 80.0 H1070" stroke="#d8dee4"/>
 <text x="58" y="84.0" text-anchor="end" font-size="12">60</text>
-<rect x="72.78" y="181.33" width="12.96" height="88.67" rx="2" fill="#94a3b8"><title>2026-09-27: 28 (partial)</title></rect>
-<text transform="translate(79.26,285) rotate(-30)" text-anchor="end" font-size="11">2026-09-27*</text>
-<rect x="91.30" y="152.83" width="12.96" height="117.17" rx="2" fill="#2563eb"><title>2026-09-28: 37</title></rect>
-<rect x="109.81" y="203.50" width="12.96" height="66.50" rx="2" fill="#2563eb"><title>2026-09-29: 21</title></rect>
-<rect x="128.33" y="156.00" width="12.96" height="114.00" rx="2" fill="#2563eb"><title>2026-09-30: 36</title></rect>
-<rect x="146.85" y="168.67" width="12.96" height="101.33" rx="2" fill="#2563eb"><title>2026-10-01: 32</title></rect>
-<rect x="165.37" y="83.17" width="12.96" height="186.83" rx="2" fill="#2563eb"><title>2026-10-02: 59</title></rect>
-<text transform="translate(171.85,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-02</text>
-<rect x="183.89" y="200.33" width="12.96" height="69.67" rx="2" fill="#2563eb"><title>2026-10-03: 22</title></rect>
-<rect x="202.41" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-10-04: 8</title></rect>
-<rect x="220.93" y="247.83" width="12.96" height="22.17" rx="2" fill="#2563eb"><title>2026-10-05: 7</title></rect>
-<rect x="239.44" y="238.33" width="12.96" height="31.67" rx="2" fill="#2563eb"><title>2026-10-06: 10</title></rect>
-<rect x="257.96" y="235.17" width="12.96" height="34.83" rx="2" fill="#2563eb"><title>2026-10-07: 11</title></rect>
-<text transform="translate(264.44,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-07</text>
-<rect x="276.48" y="184.50" width="12.96" height="85.50" rx="2" fill="#2563eb"><title>2026-10-08: 27</title></rect>
-<rect x="295.00" y="219.33" width="12.96" height="50.67" rx="2" fill="#2563eb"><title>2026-10-09: 16</title></rect>
-<rect x="313.52" y="257.33" width="12.96" height="12.67" rx="2" fill="#2563eb"><title>2026-10-10: 4</title></rect>
-<rect x="332.04" y="257.33" width="12.96" height="12.67" rx="2" fill="#2563eb"><title>2026-10-11: 4</title></rect>
-<rect x="350.56" y="254.17" width="12.96" height="15.83" rx="2" fill="#2563eb"><title>2026-10-12: 5</title></rect>
-<text transform="translate(357.04,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-12</text>
-<rect x="369.07" y="225.67" width="12.96" height="44.33" rx="2" fill="#2563eb"><title>2026-10-13: 14</title></rect>
-<rect x="387.59" y="257.33" width="12.96" height="12.67" rx="2" fill="#2563eb"><title>2026-10-14: 4</title></rect>
-<rect x="406.11" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-10-15: 8</title></rect>
-<rect x="424.63" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-10-16: 8</title></rect>
-<rect x="443.15" y="263.67" width="12.96" height="6.33" rx="2" fill="#2563eb"><title>2026-10-17: 2</title></rect>
-<text transform="translate(449.63,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-17</text>
-<rect x="461.67" y="260.50" width="12.96" height="9.50" rx="2" fill="#2563eb"><title>2026-10-18: 3</title></rect>
-<rect x="480.19" y="251.00" width="12.96" height="19.00" rx="2" fill="#2563eb"><title>2026-10-19: 6</title></rect>
-<rect x="498.70" y="238.33" width="12.96" height="31.67" rx="2" fill="#2563eb"><title>2026-10-20: 10</title></rect>
-<rect x="517.22" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-10-21: 8</title></rect>
-<rect x="535.74" y="238.33" width="12.96" height="31.67" rx="2" fill="#2563eb"><title>2026-10-22: 10</title></rect>
-<text transform="translate(542.22,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-22</text>
-<rect x="554.26" y="238.33" width="12.96" height="31.67" rx="2" fill="#2563eb"><title>2026-10-23: 10</title></rect>
-<rect x="572.78" y="263.67" width="12.96" height="6.33" rx="2" fill="#2563eb"><title>2026-10-24: 2</title></rect>
-<rect x="591.30" y="266.83" width="12.96" height="3.17" rx="2" fill="#2563eb"><title>2026-10-25: 1</title></rect>
-<rect x="609.81" y="216.17" width="12.96" height="53.83" rx="2" fill="#2563eb"><title>2026-10-26: 17</title></rect>
-<rect x="628.33" y="251.00" width="12.96" height="19.00" rx="2" fill="#2563eb"><title>2026-10-27: 6</title></rect>
-<text transform="translate(634.81,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-27</text>
-<rect x="646.85" y="241.50" width="12.96" height="28.50" rx="2" fill="#2563eb"><title>2026-10-28: 9</title></rect>
-<rect x="665.37" y="213.00" width="12.96" height="57.00" rx="2" fill="#2563eb"><title>2026-10-29: 18</title></rect>
-<rect x="683.89" y="257.33" width="12.96" height="12.67" rx="2" fill="#2563eb"><title>2026-10-30: 4</title></rect>
-<rect x="702.41" y="263.67" width="12.96" height="6.33" rx="2" fill="#2563eb"><title>2026-10-31: 2</title></rect>
-<rect x="720.93" y="260.50" width="12.96" height="9.50" rx="2" fill="#2563eb"><title>2026-11-01: 3</title></rect>
-<text transform="translate(727.41,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-01</text>
-<rect x="739.44" y="260.50" width="12.96" height="9.50" rx="2" fill="#2563eb"><title>2026-11-02: 3</title></rect>
-<rect x="757.96" y="270.00" width="12.96" height="0.00" rx="2" fill="#2563eb"><title>2026-11-03: 0</title></rect>
-<rect x="776.48" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-11-04: 8</title></rect>
-<rect x="795.00" y="251.00" width="12.96" height="19.00" rx="2" fill="#2563eb"><title>2026-11-05: 6</title></rect>
-<rect x="813.52" y="263.67" width="12.96" height="6.33" rx="2" fill="#2563eb"><title>2026-11-06: 2</title></rect>
-<text transform="translate(820.00,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-06</text>
-<rect x="832.04" y="266.83" width="12.96" height="3.17" rx="2" fill="#2563eb"><title>2026-11-07: 1</title></rect>
-<rect x="850.56" y="260.50" width="12.96" height="9.50" rx="2" fill="#2563eb"><title>2026-11-08: 3</title></rect>
-<rect x="869.07" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-11-09: 8</title></rect>
-<rect x="887.59" y="247.83" width="12.96" height="22.17" rx="2" fill="#2563eb"><title>2026-11-10: 7</title></rect>
-<rect x="906.11" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-11-11: 8</title></rect>
-<text transform="translate(912.59,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-11</text>
-<rect x="924.63" y="209.83" width="12.96" height="60.17" rx="2" fill="#2563eb"><title>2026-11-12: 19</title></rect>
-<rect x="943.15" y="254.17" width="12.96" height="15.83" rx="2" fill="#2563eb"><title>2026-11-13: 5</title></rect>
-<rect x="961.67" y="266.83" width="12.96" height="3.17" rx="2" fill="#2563eb"><title>2026-11-14: 1</title></rect>
-<rect x="980.19" y="254.17" width="12.96" height="15.83" rx="2" fill="#2563eb"><title>2026-11-15: 5</title></rect>
-<rect x="998.70" y="244.67" width="12.96" height="25.33" rx="2" fill="#2563eb"><title>2026-11-16: 8</title></rect>
-<text transform="translate(1005.19,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-16</text>
-<rect x="1017.22" y="251.00" width="12.96" height="19.00" rx="2" fill="#2563eb"><title>2026-11-17: 6</title></rect>
-<rect x="1035.74" y="235.17" width="12.96" height="34.83" rx="2" fill="#2563eb"><title>2026-11-18: 11</title></rect>
-<rect x="1054.26" y="232.00" width="12.96" height="38.00" rx="2" fill="#2563eb"><title>2026-11-19: 12</title></rect>
+<rect x="72.68" y="181.33" width="12.50" height="88.67" rx="2" fill="#94a3b8"><title>2026-09-27: 28 (partial)</title></rect>
+<text transform="translate(78.93,285) rotate(-30)" text-anchor="end" font-size="11">2026-09-27*</text>
+<rect x="90.54" y="152.83" width="12.50" height="117.17" rx="2" fill="#2563eb"><title>2026-09-28: 37</title></rect>
+<rect x="108.39" y="203.50" width="12.50" height="66.50" rx="2" fill="#2563eb"><title>2026-09-29: 21</title></rect>
+<rect x="126.25" y="156.00" width="12.50" height="114.00" rx="2" fill="#2563eb"><title>2026-09-30: 36</title></rect>
+<rect x="144.11" y="168.67" width="12.50" height="101.33" rx="2" fill="#2563eb"><title>2026-10-01: 32</title></rect>
+<rect x="161.96" y="83.17" width="12.50" height="186.83" rx="2" fill="#2563eb"><title>2026-10-02: 59</title></rect>
+<text transform="translate(168.21,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-02</text>
+<rect x="179.82" y="200.33" width="12.50" height="69.67" rx="2" fill="#2563eb"><title>2026-10-03: 22</title></rect>
+<rect x="197.68" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-10-04: 8</title></rect>
+<rect x="215.54" y="247.83" width="12.50" height="22.17" rx="2" fill="#2563eb"><title>2026-10-05: 7</title></rect>
+<rect x="233.39" y="238.33" width="12.50" height="31.67" rx="2" fill="#2563eb"><title>2026-10-06: 10</title></rect>
+<rect x="251.25" y="235.17" width="12.50" height="34.83" rx="2" fill="#2563eb"><title>2026-10-07: 11</title></rect>
+<text transform="translate(257.50,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-07</text>
+<rect x="269.11" y="184.50" width="12.50" height="85.50" rx="2" fill="#2563eb"><title>2026-10-08: 27</title></rect>
+<rect x="286.96" y="219.33" width="12.50" height="50.67" rx="2" fill="#2563eb"><title>2026-10-09: 16</title></rect>
+<rect x="304.82" y="257.33" width="12.50" height="12.67" rx="2" fill="#2563eb"><title>2026-10-10: 4</title></rect>
+<rect x="322.68" y="257.33" width="12.50" height="12.67" rx="2" fill="#2563eb"><title>2026-10-11: 4</title></rect>
+<rect x="340.54" y="254.17" width="12.50" height="15.83" rx="2" fill="#2563eb"><title>2026-10-12: 5</title></rect>
+<text transform="translate(346.79,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-12</text>
+<rect x="358.39" y="225.67" width="12.50" height="44.33" rx="2" fill="#2563eb"><title>2026-10-13: 14</title></rect>
+<rect x="376.25" y="257.33" width="12.50" height="12.67" rx="2" fill="#2563eb"><title>2026-10-14: 4</title></rect>
+<rect x="394.11" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-10-15: 8</title></rect>
+<rect x="411.96" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-10-16: 8</title></rect>
+<rect x="429.82" y="263.67" width="12.50" height="6.33" rx="2" fill="#2563eb"><title>2026-10-17: 2</title></rect>
+<text transform="translate(436.07,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-17</text>
+<rect x="447.68" y="260.50" width="12.50" height="9.50" rx="2" fill="#2563eb"><title>2026-10-18: 3</title></rect>
+<rect x="465.54" y="251.00" width="12.50" height="19.00" rx="2" fill="#2563eb"><title>2026-10-19: 6</title></rect>
+<rect x="483.39" y="238.33" width="12.50" height="31.67" rx="2" fill="#2563eb"><title>2026-10-20: 10</title></rect>
+<rect x="501.25" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-10-21: 8</title></rect>
+<rect x="519.11" y="238.33" width="12.50" height="31.67" rx="2" fill="#2563eb"><title>2026-10-22: 10</title></rect>
+<text transform="translate(525.36,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-22</text>
+<rect x="536.96" y="238.33" width="12.50" height="31.67" rx="2" fill="#2563eb"><title>2026-10-23: 10</title></rect>
+<rect x="554.82" y="263.67" width="12.50" height="6.33" rx="2" fill="#2563eb"><title>2026-10-24: 2</title></rect>
+<rect x="572.68" y="266.83" width="12.50" height="3.17" rx="2" fill="#2563eb"><title>2026-10-25: 1</title></rect>
+<rect x="590.54" y="216.17" width="12.50" height="53.83" rx="2" fill="#2563eb"><title>2026-10-26: 17</title></rect>
+<rect x="608.39" y="251.00" width="12.50" height="19.00" rx="2" fill="#2563eb"><title>2026-10-27: 6</title></rect>
+<text transform="translate(614.64,285) rotate(-30)" text-anchor="end" font-size="11">2026-10-27</text>
+<rect x="626.25" y="241.50" width="12.50" height="28.50" rx="2" fill="#2563eb"><title>2026-10-28: 9</title></rect>
+<rect x="644.11" y="213.00" width="12.50" height="57.00" rx="2" fill="#2563eb"><title>2026-10-29: 18</title></rect>
+<rect x="661.96" y="257.33" width="12.50" height="12.67" rx="2" fill="#2563eb"><title>2026-10-30: 4</title></rect>
+<rect x="679.82" y="263.67" width="12.50" height="6.33" rx="2" fill="#2563eb"><title>2026-10-31: 2</title></rect>
+<rect x="697.68" y="260.50" width="12.50" height="9.50" rx="2" fill="#2563eb"><title>2026-11-01: 3</title></rect>
+<text transform="translate(703.93,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-01</text>
+<rect x="715.54" y="260.50" width="12.50" height="9.50" rx="2" fill="#2563eb"><title>2026-11-02: 3</title></rect>
+<rect x="733.39" y="270.00" width="12.50" height="0.00" rx="2" fill="#2563eb"><title>2026-11-03: 0</title></rect>
+<rect x="751.25" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-11-04: 8</title></rect>
+<rect x="769.11" y="251.00" width="12.50" height="19.00" rx="2" fill="#2563eb"><title>2026-11-05: 6</title></rect>
+<rect x="786.96" y="263.67" width="12.50" height="6.33" rx="2" fill="#2563eb"><title>2026-11-06: 2</title></rect>
+<text transform="translate(793.21,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-06</text>
+<rect x="804.82" y="266.83" width="12.50" height="3.17" rx="2" fill="#2563eb"><title>2026-11-07: 1</title></rect>
+<rect x="822.68" y="260.50" width="12.50" height="9.50" rx="2" fill="#2563eb"><title>2026-11-08: 3</title></rect>
+<rect x="840.54" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-11-09: 8</title></rect>
+<rect x="858.39" y="247.83" width="12.50" height="22.17" rx="2" fill="#2563eb"><title>2026-11-10: 7</title></rect>
+<rect x="876.25" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-11-11: 8</title></rect>
+<text transform="translate(882.50,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-11</text>
+<rect x="894.11" y="209.83" width="12.50" height="60.17" rx="2" fill="#2563eb"><title>2026-11-12: 19</title></rect>
+<rect x="911.96" y="254.17" width="12.50" height="15.83" rx="2" fill="#2563eb"><title>2026-11-13: 5</title></rect>
+<rect x="929.82" y="266.83" width="12.50" height="3.17" rx="2" fill="#2563eb"><title>2026-11-14: 1</title></rect>
+<rect x="947.68" y="254.17" width="12.50" height="15.83" rx="2" fill="#2563eb"><title>2026-11-15: 5</title></rect>
+<rect x="965.54" y="244.67" width="12.50" height="25.33" rx="2" fill="#2563eb"><title>2026-11-16: 8</title></rect>
+<text transform="translate(971.79,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-16</text>
+<rect x="983.39" y="251.00" width="12.50" height="19.00" rx="2" fill="#2563eb"><title>2026-11-17: 6</title></rect>
+<rect x="1001.25" y="235.17" width="12.50" height="34.83" rx="2" fill="#2563eb"><title>2026-11-18: 11</title></rect>
+<rect x="1019.11" y="232.00" width="12.50" height="38.00" rx="2" fill="#2563eb"><title>2026-11-19: 12</title></rect>
+<rect x="1036.96" y="263.67" width="12.50" height="6.33" rx="2" fill="#2563eb"><title>2026-11-20: 2</title></rect>
+<rect x="1054.82" y="257.33" width="12.50" height="12.67" rx="2" fill="#2563eb"><title>2026-11-21: 4</title></rect>
+<text transform="translate(1061.07,285) rotate(-30)" text-anchor="end" font-size="11">2026-11-21</text>
 </g></svg>
