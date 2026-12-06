@@ -1,15 +1,43 @@
 ---
-title: ROBONEXT2026 出展記録・ポスターと動画
-description: 2026年12月2日から4日までインテックス大阪で開催されたROBONEXT2026への中沢研究室の出展記録です。7件の展示ポスターと紹介動画を公開しています。
+title: ROBONEXT2026 出展記録・会場写真・ポスターと動画
+extra_css: /assets/css/robonext.css
+description: 2026年12月2日から4日までインテックス大阪で開催されたROBONEXT2026への中沢研究室の出展記録です。会場写真と7件の展示ポスター・紹介動画を公開しています。
 ---
 
 # ROBONEXT2026 出展記録
 
-金沢工業大学 情報工学科 中沢実研究室は、2026年12月2日（水）〜4日（金）にインテックス大阪で開催された「ROBONEXT2026」に出展しました。出展の記録として、7件の展示ポスターと紹介動画を公開します。
+金沢工業大学 情報工学科 中沢実研究室は、2026年12月2日（水）〜4日（金）にインテックス大阪で開催された「ROBONEXT2026」に出展しました。出展の記録として、会場の様子と7件の展示ポスター・紹介動画を公開します。
 
 - **会期：** 2026年12月2日（水）〜4日（金）
 - **会場：** インテックス大阪
 - **関連ニュース：** [金沢工業大学による出展紹介（動画あり）](https://www.kanazawa-it.ac.jp/kitnews/2026/1125_robonext.html)
+
+## 会場の様子
+
+展示ブースや来場者との交流、出展準備の様子を写真で紹介します。写真をクリックすると元の画像をご覧いただけます。
+
+<div class="robonext-gallery">
+  <figure>
+    <a href="{{ '/RoboNEXT2026/image/IMG20261202092020.jpg' | relative_url }}"><img src="{{ '/RoboNEXT2026/image/IMG20261202092020.jpg' | relative_url }}" alt="中沢研究室の展示ブース" width="4096" height="3072" loading="lazy" decoding="async"></a>
+    <figcaption>中沢研究室の展示ブース</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ '/RoboNEXT2026/image/IMG20261202121255.jpg' | relative_url }}"><img src="{{ '/RoboNEXT2026/image/IMG20261202121255.jpg' | relative_url }}" alt="展示ブースでの紹介・説明の様子" width="4096" height="3072" loading="lazy" decoding="async"></a>
+    <figcaption>展示ブースでの紹介・説明の様子</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ '/RoboNEXT2026/image/IMG20261202144322.jpg' | relative_url }}"><img src="{{ '/RoboNEXT2026/image/IMG20261202144322.jpg' | relative_url }}" alt="来場者との交流の様子" width="4096" height="3072" loading="lazy" decoding="async"></a>
+    <figcaption>来場者との交流の様子</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ '/RoboNEXT2026/image/IMG20261201182342.jpg' | relative_url }}"><img src="{{ '/RoboNEXT2026/image/IMG20261201182342.jpg' | relative_url }}" alt="双腕ロボットの展示準備" width="4096" height="3072" loading="lazy" decoding="async"></a>
+    <figcaption>双腕ロボットの展示準備</figcaption>
+  </figure>
+  <figure>
+    <a href="{{ '/RoboNEXT2026/image/IMG20261201192912.jpg' | relative_url }}"><img src="{{ '/RoboNEXT2026/image/IMG20261201192912.jpg' | relative_url }}" alt="ROBONEXT2026の会場での集合写真" width="3072" height="4096" loading="lazy" decoding="async"></a>
+    <figcaption>ROBONEXT2026の会場での集合写真</figcaption>
+  </figure>
+</div>
 
 ## 展示ポスター・紹介動画
 

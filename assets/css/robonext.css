@@ -1,0 +1,37 @@
+.robonext-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 24px 0 36px;
+}
+
+.robonext-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.robonext-gallery a {
+  display: block;
+}
+
+.robonext-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.robonext-gallery figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .robonext-gallery {
+    grid-template-columns: 1fr;
+  }
+}
