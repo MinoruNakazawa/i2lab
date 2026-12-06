@@ -17,14 +17,14 @@ description: 2026年12月2日から4日までインテックス大阪で開催�
 
 | 展示内容 | ポスター | 紹介動画 |
 | --- | --- | --- |
-| 四足歩行ロボットによる屋内自律巡回システム（Unitree Go2） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_dog.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_Go2.mp4' | relative_url }}) |
-| UWBとLiDARを組み合わせた作業者支援向け移動ロボット | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_UWB.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_UWB.mp4' | relative_url }}) |
-| OpenArm 2.0とπ0.5を用いた双腕ロボット | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_OpenArm_pi05_poster.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_OpenArm_pi05.mp4' | relative_url }}) |
-| Project DANYA（Real 3D表情ロボ） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_danya.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_DANYA.mp4' | relative_url }}) |
-| 3D LiDARを用いた交差点解析システム | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_intersection_poster.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_Intersection.mp4' | relative_url }}) |
-| AI将棋解説文生成システム | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_AI_shogi_poster.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_AI_Shogi.mp4' | relative_url }}) |
-| 家庭用体感システム「4DX@HOME」（ポスター表記：4D@HOME） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_4D@HOME.pdf' | relative_url }}) | [動画を見る]({{ '/RoboNEXT2026/movie/robonext_4d@home.mp4' | relative_url }}) |
+| 四足歩行ロボットによる屋内自律巡回システム（Unitree Go2） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_dog.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_11.mp4) |
+| UWBとLiDARを組み合わせた作業者支援向け移動ロボット | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_UWB.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_12.mp4) |
+| OpenArm 2.0とπ0.5を用いた双腕ロボット | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_OpenArm_pi05_poster.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_13.mp4) |
+| Project DANYA（Real 3D表情ロボ） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_danya.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_15.mp4) |
+| 3D LiDARを用いた交差点解析システム | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_intersection_poster.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_14.mp4) |
+| AI将棋解説文生成システム | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_AI_shogi_poster.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_16.mp4) |
+| 家庭用体感システム「4DX@HOME」（ポスター表記：4D@HOME） | [PDFを見る]({{ '/RoboNEXT2026/poster/robonext_4D@HOME.pdf' | relative_url }}) | [動画を見る](https://s3-ap-northeast-1.amazonaws.com/mp4.video.honko.kanazawa-it.ac.jp/20261125_robonext_17.mp4) |
 
-動画は約5〜63MBです。通信環境によっては読み込みに時間がかかります。
+紹介動画は、[金沢工業大学の出展紹介記事](https://www.kanazawa-it.ac.jp/kitnews/2026/1125_robonext.html)で使用されている大学配信の動画にリンクしています。
 
 [研究室トップの最新情報へ戻る]({{ '/' | relative_url }}#news)
